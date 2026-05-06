@@ -1,1 +1,5 @@
-# EDA_PROJECT
+### EDA on STUDENT PLACEMENT DATA
+
+This project performs Exploratory Data Analysis (EDA) on a student placement dataset to understand the key factors affecting placement outcomes. The dataset includes features such as CGPA, technical skills, internships, projects, and salary details. The goal is to identify patterns and relationships between these variables and placement status. Using Python libraries like Pandas, NumPy, Matplotlib, and Seaborn, the data is cleaned, processed, and visualized. The analysis helps in understanding how different attributes contribute to employability. It also provides insights into student performance and industry expectations.
+
+The analysis shows that CGPA, technical skills, internships, and projects significantly influence student placements. Students with higher academic performance and practical experience have better placement chances. Technical skills demonstrate a strong relationship with successful job offers. Additionally, candidates with more projects and internships tend to perform better in recruitment. Salary trends indicate that highly skilled students receive better packages. Overall, a combination of academic excellence and real-world experience is essential for career success.
